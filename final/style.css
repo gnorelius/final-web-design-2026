@@ -11,7 +11,9 @@
 .navbar-nav .nav-link.active {
   color: #FFFFFF;
 }
-
+.navbar-toggler {
+border-color: #6a5ba4
+}
 :root {
   /* Brand & Header (Deep cool plum-slate to make your light logo pop) */
   --bg-header: #ded6ffc0;         /* Muted Eggplant / Slate Indigo */
