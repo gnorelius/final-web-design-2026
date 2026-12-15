@@ -14,7 +14,7 @@
 
 :root {
   /* Brand & Header (Deep cool plum-slate to make your light logo pop) */
-  --bg-header: #262236;         /* Muted Eggplant / Slate Indigo */
+  --bg-header: #ded6ffc0;         /* Muted Eggplant / Slate Indigo */
   --logo-tint: #D6DEE8;         /* Reference tone of your bluish-gray logo */
   
   /* Main Surfaces */
@@ -57,7 +57,7 @@ header a {
 }
 
 header a:hover {
-  color: #FFFFFF;
+  color: #ffffff;
 }
 
 /* Cards & Containers */
@@ -100,4 +100,20 @@ button, .btn-primary {
 
 button:hover, .btn-primary:hover {
   background-color: var(--accent-hover);
+}
+
+/* Default link color */
+.navbar .nav-link {
+  color: var(--text-on-dark); /* Soft off-white (#F4F3F8) */
+}
+
+/* Hover color */
+.navbar .nav-link:hover {
+  color: var(--accent-primary); /* Soft violet (#7C5CFC) */
+}
+
+/* Active page link color (the page you are currently on) */
+.navbar .nav-link.active {
+  color: var(--accent-primary) !important; /* Overrides Bootstrap's white active state */
+  font-weight: 600;
 }
