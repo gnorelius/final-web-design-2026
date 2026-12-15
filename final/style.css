@@ -57,7 +57,7 @@ header a {
 }
 
 header a:hover {
-  color: #ffffff;
+  color: #3B3554;
 }
 
 /* Cards & Containers */
@@ -71,7 +71,7 @@ header a:hover {
 
 /* Optional Soft Lavender Highlight Box / Tag */
 .badge, .highlight-box {
-  background-color: var(--bg-accent-tint);
+  background-color: #6a5ba4;
   color: #4C35B5;
   border-radius: 6px;
   padding: 0.25rem 0.6rem;
@@ -88,8 +88,8 @@ a {
 }
 
 button, .btn-primary {
-  background-color: var(--accent-primary);
-  color: #FFFFFF;
+  background-color: #6a5ba4;
+  color: #6a5ba4;
   border: none;
   border-radius: 6px;
   padding: 0.6rem 1.2rem;
@@ -114,6 +114,9 @@ button:hover, .btn-primary:hover {
 
 /* Active page link color (the page you are currently on) */
 .navbar .nav-link.active {
-  color: var(--accent-primary) !important; /* Overrides Bootstrap's white active state */
+  color:#6a5ba4 !important; /* Overrides Bootstrap's white active state */
   font-weight: 600;
+}
+.navbar-nav .nav-link {
+color:#6a5ba4 
 }
