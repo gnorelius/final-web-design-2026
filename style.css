@@ -123,3 +123,10 @@ button:hover, .btn-primary:hover {
 .navbar-nav .nav-link {
 color:#FFFFFF 
 }
+
+.card-link {
+  color: #494C8F;
+  text-decoration: none;
+  transition: color 0.2s ease;
+  color:#494C8F
+}
