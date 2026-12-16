@@ -4,7 +4,7 @@
 }
 
 .navbar-nav .nav-link {
-  color: var(--text-on-dark);
+  color: #FFFFFF;
 }
 
 .navbar-nav .nav-link:hover,
@@ -12,25 +12,25 @@
   color: #FFFFFF;
 }
 .navbar-toggler {
-border-color: #6a5ba4
+border-color: #ffffff
 }
 :root {
   /* Brand & Header (Deep cool plum-slate to make your light logo pop) */
-  --bg-header: #a1a5c3;         /* Muted Eggplant / Slate Indigo */
+  --bg-header: #494C8F;         /* Muted Eggplant / Slate Indigo */
   --logo-tint: #D6DEE8;         /* Reference tone of your bluish-gray logo */
   
   /* Main Surfaces */
-  --bg-page: #bbc0e0c0;           /* Whisper-Light Lavender Gray */
-  --bg-card: #FFFFFF;           /* Crisp White for elevated cards */
+  --bg-page: #494C8F;           /* Whisper-Light Lavender Gray */
+  --bg-card: #e1eaf2;           /* Crisp White for elevated cards */
   --bg-accent-tint: #EDE9FE;    /* Soft Pastel Lavender for highlights/badges */
   
   /* Typography */
-  --text-primary: #221F30;      /* Deep Charcoal Indigo (soft, readable contrast) */
-  --text-secondary: #5E5A70;    /* Muted Cool Gray-Purple for subtitles */
+  --text-primary: #FFFFFF;      /* Deep Charcoal Indigo (soft, readable contrast) */
+  --text-secondary: #FFFFFF;    /* Muted Cool Gray-Purple for subtitles */
   --text-on-dark: #F4F3F8;      /* Soft Off-White for header links */
 
   /* Accents & Interactive Elements */
-  --accent-primary: #7C5CFC;    /* Modern Soft Violet for primary buttons/links */
+  --accent-primary: #FFFFFF;    /* Modern Soft Violet for primary buttons/links */
   --accent-hover: #6441E5;      /* Deeper Iris Purple for hover states */
   --border-subtle: #E2DFEC;     /* Pale Lilac-Gray for dividers and inputs */
 }
@@ -46,8 +46,8 @@ body {
 
 /* Header & Navigation */
 .header {
-  background-color: #3B3554;
-  color: #3B3554;
+  background-color: #FFFFFF;
+  color: #FFFFFF;
   padding: 1rem 2rem;
   border-bottom: 1px solid #35304A;
 }
@@ -59,7 +59,7 @@ header a {
 }
 
 header a:hover {
-  color: #3B3554;
+  color: #FFFFFF;
 }
 
 /* Cards & Containers */
@@ -111,14 +111,14 @@ button:hover, .btn-primary:hover {
 
 /* Hover color */
 .navbar .nav-link:hover {
-  color: var(--accent-primary); /* Soft violet (#7C5CFC) */
+  color: #84888c; /* Soft violet (#7C5CFC) */
 }
 
 /* Active page link color (the page you are currently on) */
 .navbar .nav-link.active {
-  color:#6a5ba4 !important; /* Overrides Bootstrap's white active state */
+  color:#FFFFFF ; /* Overrides Bootstrap's white active state */
   font-weight: 600;
 }
 .navbar-nav .nav-link {
-color:#6a5ba4 
+color:#FFFFFF 
 }
