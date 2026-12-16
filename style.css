@@ -1,6 +1,7 @@
 .navbar {
   background-color: var(--bg-header); /* #262236 (or #3B3554 if you prefer) */
   padding: 10px 24px;
+  border-bottom: 1px solid #e1eaf2; /* Subtle divider for separation */
 }
 
 .navbar-nav .nav-link {
@@ -16,7 +17,7 @@ border-color: #ffffff
 }
 :root {
   /* Brand & Header (Deep cool plum-slate to make your light logo pop) */
-  --bg-header: #494C8F;         /* Muted Eggplant / Slate Indigo */
+  --bg-header: #5E62AD;         /* Muted Eggplant / Slate Indigo */
   --logo-tint: #D6DEE8;         /* Reference tone of your bluish-gray logo */
   
   /* Main Surfaces */
